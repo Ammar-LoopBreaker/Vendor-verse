@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendor Verse — Find Your Next Street Food Fix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Caveat:wght@600;700&family=Work+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="nav wrap">
+    <a href="#top" class="logo"><span class="dot"></span>Vendor&nbsp;Verse</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#vendors">Stalls</a></li>
+      <li><a href="#items">Menu</a></li>
+      <li><a href="#orders">My Orders</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#sell">Sell here</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn orders-btn" id="ordersNavBtn" aria-label="View my orders">
+        📦 Orders <span class="count-pill" id="ordersCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartOpenBtn" aria-label="Open cart">
+        🧾 Cart <span class="count-pill" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div class="lights" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">✦ good food, no fixed address ✦</span>
+      <h1 class="hero-title">Find the cart.<br>Skip the line.<br><em>Eat like a local.</em></h1>
+      <p class="hero-sub">Vendor Verse maps every taco cart, chaat stall, and noodle wok in your neighborhood — browse real menus, place your order, and pick it up hot. All prices in ₹.</p>
+      <div class="hero-actions">
+        <a href="#vendors" class="btn btn-primary">Browse stalls near you</a>
+        <a href="#sell" class="btn btn-ghost">I run a food cart →</a>
+      </div>
+      <div class="search-pad">
+        <div class="search-field">
+          <span>📍</span>
+          <input type="text" id="locationInput" placeholder="Your neighborhood">
+        </div>
+        <div class="search-field">
+          <span>🔎</span>
+          <input type="text" id="searchInput" placeholder="Search tacos, chaat, noodles…">
+        </div>
+        <button class="btn btn-primary" id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="badge-float b1">⭐ 4.8 avg rating</div>
+      <div class="plate"><span class="plate-emoji">🌮</span></div>
+      <div class="badge-float b2">🔥 320+ carts live</div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>320+</b><span>Active vendors</span></div>
+    <div class="stat"><b>18</b><span>Cities covered</span></div>
+    <div class="stat"><b>92k</b><span>Orders served</span></div>
+    <div class="stat"><b>4.8★</b><span>Average rating</span></div>
+  </div>
+</div>
+
+<section id="vendors">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="tag">the stalls</span>
+        <h2 class="section-title">Vendors cooking near you</h2>
+        <p class="section-desc">Every card links to a real menu — filter by craving and see who's open right now.</p>
+      </div>
+    </div>
+    <div class="controls-row">
+      <div class="chips" id="categoryChips"></div>
+      <div class="side-controls">
+        <button class="fav-toggle" id="favToggle">♥ Favorites only</button>
+        <select class="sort-select" id="sortSelect">
+          <option value="recommended">Sort: Recommended</option>
+          <option value="rating">Sort: Rating (high–low)</option>
+          <option value="distance">Sort: Distance (nearest)</option>
+          <option value="price">Sort: Price (low–high)</option>
+        </select>
+      </div>
+    </div>
+    <div class="vendor-grid" id="vendorGrid"></div>
+  </div>
+</section>
+
+<section id="items" style="background:var(--paper);">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="tag">the menu board</span>
+        <h2 class="section-title">Today's popular orders</h2>
+        <p class="section-desc">Tap + to add straight to your ticket. Quantities update live, all prices in rupees.</p>
+      </div>
+    </div>
+    <div class="item-grid" id="itemGrid"></div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="tag">simple as street food</span>
+        <h2 class="section-title">How Vendor Verse works</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Find a cart nearby</h3>
+        <p>Filter by cuisine, distance, or what's open right now — no more wandering blocks for the right smell.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>Order and pay ahead</h3>
+        <p>Build your ticket from the real menu, pay in the app, and get a pickup time before you leave home.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Pick up hot and fresh</h3>
+        <p>Walk up, skip the line, and grab your order straight off the grill.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="orders" id="orders">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="tag">your ticket history</span>
+        <h2 class="section-title">My orders</h2>
+        <p class="section-desc">Every order you place shows up here, with live status until it's ready for pickup.</p>
+      </div>
+    </div>
+    <div class="order-list" id="orderList"></div>
+  </div>
+</section>
+
+<section id="sell">
+  <div class="wrap">
+    <div class="vendor-cta">
+      <div>
+        <span class="eyebrow" style="color:var(--charcoal);">✦ for vendors ✦</span>
+        <h2>Run a food cart? Get discovered.</h2>
+        <p>Set up your stall page in minutes, publish your real menu, and start taking orders from people already craving what you make.</p>
+        <ul class="vc-list">
+          <li>No setup fees, no long contracts</li>
+          <li>You keep full control of your menu and prices</li>
+          <li>Payouts land in your account weekly</li>
+        </ul>
+        <a href="#" class="btn btn-dark" id="joinTop">Start your stall page</a>
+      </div>
+      <div class="vc-card">
+        <h4>Join as a vendor</h4>
+        <p>Tell us where you cook — we'll follow up within a day.</p>
+        <input type="text" placeholder="Cart or stall name">
+        <input type="text" placeholder="City or neighborhood">
+        <input type="email" placeholder="Email address">
+        <button class="btn btn-primary" id="joinSubmit">Request an invite</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Vendor Verse</div>
+        <p>The everyday marketplace for street food carts and the people who love them. Built for the sidewalk, not the strip mall.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#vendors">All stalls</a></li>
+          <li><a href="#items">Popular items</a></li>
+          <li><a href="#orders">My orders</a></li>
+          <li><a href="#how">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Vendors</h5>
+        <ul>
+          <li><a href="#sell">Sell on Vendor Verse</a></li>
+          <li><a href="#">Vendor dashboard</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Vendor Verse. All rights reserved.</span>
+      <span>Made for street corners everywhere.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Order ticket">
+  <div class="cart-head">
+    <h3>Your ticket</h3>
+    <button class="close-btn" id="cartCloseBtn" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="zigzag"></div>
+  <div class="cart-summary">
+    <textarea class="note-field" id="orderNote" rows="2" placeholder="Add a note for the vendor (optional) — e.g. extra spicy, no onions"></textarea>
+    <div class="sum-row"><span>Subtotal</span><span id="sumSubtotal">₹0</span></div>
+    <div class="sum-row"><span>Service fee</span><span id="sumFee">₹0</span></div>
+    <div class="sum-row total"><span>Total</span><span id="sumTotal">₹0</span></div>
+    <button class="btn btn-primary" id="checkoutBtn">Place order</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
