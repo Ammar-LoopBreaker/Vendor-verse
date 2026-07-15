@@ -1,11 +1,3 @@
-/* =========================================================
-   Vendor Verse — Stylesheet
-   Sections: Tokens / Base / Buttons / Header / Hero / Stats /
-   Section shell / Chips & controls / Vendor cards / Item cards /
-   How it works / Vendor CTA / Orders / Footer / Cart drawer / Responsive
-   ========================================================= */
-
-/* ---------- Tokens ---------- */
 :root{
   --charcoal:#1C1613;
   --charcoal-2:#241C18;

@@ -1,8 +1,3 @@
-/* =========================================================
-   Vendor Verse — App logic
-   Sections: Data / State / Helpers / Chips / Vendors / Items /
-   Cart / Orders / Toast / Search / Join form / Nav / Reveal / Init
-   ========================================================= */
 (function () {
   "use strict";
 
